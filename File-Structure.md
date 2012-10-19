@@ -16,6 +16,22 @@ Client-side third-party Javascript libraries and plugins.
 
 Client-side Javascript files that are part of the app but are not views. 
 
+#### config.js
+
+All client-side configuration options.
+
+#### instrumentation.js
+
+Code related to third-party analytics services.
+
+#### query.js
+
+Work around the lack of limit/offset in clientside queries.
+
+#### router.js
+
+Takes care of (you guess it) routing. 
+
 ### views
 
 Each view has one html template (that uses [Handlebars](http://handlebarsjs.com)) and one Javascript "controller". 
