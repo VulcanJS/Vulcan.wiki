@@ -62,6 +62,24 @@ Files that need to be served at the root of the domain, i.e. images and [EpicEdi
 
 Files that are only accessible to the server
 
+### notifications.js
+
+All methods related to notifications. 
+
+**Note:** Any user can generate notifications for any other user through their actions on the site, so there cannot be any permission control for notifications. For this reason it's important that creating new notifications can only be done server-side to avoid abuse. 
+
+### publish.js
+
+Contains the `publish` methods that indicate which data should be sent to the client, as well as the `allow` methods that set the client's `insert`, `update`, and `remove` rights.
+
+### scoring.js
+
+Contains the post & comments scoring algorithm as well as the timer that runs it every n seconds. 
+
+### users.js
+
+All user-related server-side code, mainly the user creation callback. 
+
 ## Smart.json
 
 The [Meteorite](https://github.com/oortcloud/meteorite/) smart package file. 
