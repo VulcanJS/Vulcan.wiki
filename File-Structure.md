@@ -16,19 +16,19 @@ Client-side third-party Javascript libraries and plugins.
 
 Client-side Javascript files that are part of the app but are not views. 
 
-#### config.js
+### lib/config.js
 
 All client-side configuration options.
 
-#### instrumentation.js
+#### lib/instrumentation.js
 
 Code related to third-party analytics services.
 
-#### query.js
+### lib/query.js
 
 Work around the lack of limit/offset in clientside queries.
 
-#### router.js
+### lib/router.js
 
 Takes care of (you guess it) routing. 
 
