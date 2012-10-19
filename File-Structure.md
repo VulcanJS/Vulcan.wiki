@@ -26,7 +26,7 @@ Each view has one html template (that uses [Handlebars](http://handlebarsjs.com)
 
 [App.js](https://github.com/SachaG/Telescope/wiki/App.js) is the root controller that loads the data and the rest of the views. 
 
-## Common
+## common
 
 Files that are common to both the client and server. 
 
@@ -54,11 +54,11 @@ All user-related helper methods.
 
 Methods for upvoting and downvoting posts and comments.
 
-## Public
+## public
 
 Files that need to be served at the root of the domain, i.e. images and [EpicEditor](http://epiceditor.com) stuff. 
 
-## Server
+## server
 
 Files that are only accessible to the server
 
