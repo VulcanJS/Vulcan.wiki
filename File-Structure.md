@@ -1,3 +1,5 @@
+Here's a quick overview of the top-level file structure of Telescope. See individual sections for more details. 
+
 ## .meteor
 
 The only thing that matters in there is `packages`. Add the official Meteor packages that you're using to it. 
