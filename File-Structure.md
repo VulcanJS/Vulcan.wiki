@@ -20,7 +20,11 @@ Client-side Javascript files that are part of the app but are not views.
 
 All client-side configuration options.
 
-#### lib/instrumentation.js
+### lib/handlebars.js
+
+Handlebars template helpers. 
+
+### lib/instrumentation.js
 
 Code related to third-party analytics services.
 
