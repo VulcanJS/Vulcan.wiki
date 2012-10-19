@@ -38,6 +38,6 @@ Files that need to be served at the root of the domain, i.e. images and [EpicEdi
 
 Files that are only accessible to the server. See server. 
 
-# Smart.json
+## Smart.json
 
 The [Meteorite](https://github.com/oortcloud/meteorite/) smart package file. 
