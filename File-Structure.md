@@ -22,11 +22,9 @@ Client-side Javascript files that are part of the app but are not views.
 
 ### views
 
-Holds all the views.
+Each view has one html template (that uses [Handlebars](http://handlebarsjs.com)) and one javascript "controller". 
 
-### app.html, app.js, body.html, body.js
-
-See views.
+[App.js](https://github.com/SachaG/Telescope/wiki/App.js) is the root controller that loads the data and the rest of the views. 
 
 ## Common
 
