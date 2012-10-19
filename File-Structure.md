@@ -22,13 +22,37 @@ Client-side Javascript files that are part of the app but are not views.
 
 ### views
 
-Each view has one html template (that uses [Handlebars](http://handlebarsjs.com)) and one javascript "controller". 
+Each view has one html template (that uses [Handlebars](http://handlebarsjs.com)) and one Javascript "controller". 
 
 [App.js](https://github.com/SachaG/Telescope/wiki/App.js) is the root controller that loads the data and the rest of the views. 
 
 ## Common
 
-Files that are common to both the client and server. See common. 
+Files that are common to both the client and server. 
+
+### js/
+
+Third-party Javascript plugins. 
+
+### post.js, comment.js, category.js
+
+These are methods to create new posts, comments, and categories that can be called from either the client or the server. 
+
+### errors.js
+
+Code related to handling and displaying errors. 
+
+### helpers.js
+
+Helper methods that are available to both client and server. 
+
+### users.js
+
+All user-related helper methods. 
+
+### vote.js
+
+Methods for upvoting and downvoting posts and comments.
 
 ## Public
 
@@ -36,7 +60,7 @@ Files that need to be served at the root of the domain, i.e. images and [EpicEdi
 
 ## Server
 
-Files that are only accessible to the server. See server. 
+Files that are only accessible to the server
 
 ## Smart.json
 
