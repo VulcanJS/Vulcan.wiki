@@ -80,6 +80,8 @@ Contains the post & comments scoring algorithm as well as the timer that runs it
 
 All user-related server-side code, mainly the user creation callback. 
 
-## smart.json
+## root
+
+### smart.json
 
 The [Meteorite](https://github.com/oortcloud/meteorite/) smart package file. 
