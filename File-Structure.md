@@ -1,9 +1,5 @@
 Here's a quick overview of the top-level file structure of Telescope. See individual sections for more details. 
 
-## .meteor
-
-The only thing that matters in there is `packages`. Add the official Meteor packages that you're using to it. 
-
 ## client
 
 The files you put in a Meteor project's `client` directory are only accessible by the client. Mainly, we put client-side javascript and our templates in there. 
@@ -79,6 +75,10 @@ Contains the post & comments scoring algorithm as well as the timer that runs it
 ### users.js
 
 All user-related server-side code, mainly the user creation callback. 
+
+## .meteor
+
+The only thing that matters in there is `packages`. Add the official Meteor packages that you're using to it. 
 
 ## root
 
