@@ -12,3 +12,26 @@ If this is checked, anybody will be able to view the site's content, but users w
 
 If this is checked, posts will be marked as "pending" by default and will need to be individually be approved before they're displayed on the site. 
 
+### Site Title
+
+Your site's title as it appears in the nav bar. 
+
+### Logo URL
+
+If you want to, you can use an image as your logo. If provided, that image will replace the site title text.
+
+### Logo Height & Width
+
+If you provide an image, you will need to specify the dimensions you want it to be displayed at. 
+
+### Mixpanel, Clicky, and Gosquared IDs
+
+API keys for hooking up various analytics services. Each analytic service's snippet code will only be loaded if their respective ID is provided.
+
+### Footer Code
+
+Any text or HTML code you'd like to appear in the footer.
+
+### Notes
+
+A convenient spot to write down notes for internal use. 
