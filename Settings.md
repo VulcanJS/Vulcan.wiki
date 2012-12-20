@@ -18,6 +18,18 @@ How often (in seconds) all posts get their score recalculated in the background 
 
 Set it to "0" to disable automatic scoring calculations, for example if you're using Telescope without its voting/ranking features. 
 
+### Post interval
+
+The number of seconds users must wait after posting before being able to post again (to prevent flooding). Set to 0 to disable, defaults to 30. 
+
+### Comment interval
+
+The number of seconds users must wait after commenting before being able to commenting again (to prevent flooding). Set to 0 to disable, defaults to 15. 
+
+### Max Posts
+
+The maximum number of posts users can post per 24 hour period (also an anti-flooding measure). Defaults to 30.
+
 ### Site Title
 
 Your site's title as it appears in the nav bar. 
