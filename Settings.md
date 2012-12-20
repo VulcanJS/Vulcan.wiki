@@ -14,9 +14,7 @@ If this is checked, posts will be marked as "pending" by default and will need t
 
 ### Score update interval
 
-How often (in seconds) all posts get their score recalculated in the background based on the number of votes they have and how long ago they've been submitted. Defaults to 30 seconds if blank. 
-
-Set it to "0" to disable automatic scoring calculations, for example if you're using Telescope without its voting/ranking features. 
+How often (in seconds) all posts get their score recalculated in the background based on the number of votes they have and how long ago they've been submitted. Defaults to 30 seconds if blank. Set it to "0" to disable automatic scoring calculations, for example if you're using Telescope without its voting/ranking features. 
 
 ### Post interval
 
