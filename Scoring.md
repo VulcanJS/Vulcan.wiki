@@ -18,6 +18,15 @@ The formular looks something like this:
 
 We're raising the age to the power of 1.3 (which is a more or less random value by the way) because we don't want score to decrease linearly, but exponentially. 
 
+## When Does It Run?
+
+Our algorithm runs in two cases:
+
+1. Somebody does an action that affects a post's score (i.e. upvoting or downvoting)
+2. Every 30 seconds (that value is customizable in the settings panel)
+
+Note that in the second case, the algorithm runs for *every* post in the database (or almost — more on this later).
+
 ## Unequal Votes
 
 Unlike in a democracy, Telescope doesn't even try to pretend that everybody has the same voting power. 
@@ -47,3 +56,9 @@ Since it's hard to know exactly when rankings have been affected or not, we're c
 To get this value `x`, we calculate the "power" of a single vote after `n` days. We will assume that after n days, a single vote will not be powerful enough to affect posts' ranking order.
 
 The value of `n` depends on how much votes your posts are getting: the more votes you get, the lower `n` can be. 
+
+## Inactive Flag
+
+Note that if the score difference is lower than `x`, not only do we not update the database, but we also set an `inactive` flag to leave that post our of future calculations completely and save us some CPU cycles. 
+
+That flag will be removed if somebody ever takes an action that affects the post's score directly (i.e. upvoting or downvoting). 
