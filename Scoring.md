@@ -36,4 +36,14 @@ In the future, voting power will also be affected by karma. So a user with a ver
 
 ## Lazy Scoring
 
-The scoring algorithm runs every 30 seconds. 
+The scoring algorithm runs every 30 seconds. But we must remember we're only interested in scores because they let us rank items by popularity. 
+
+If the ranks don't change, then running the scoring algorithm has been useless. 
+
+While we can't avoid running the scoring algorithm, we can at least avoid committing its results to the database if it doesn't affect the rankings (which will in turn prevent Meteor from pushing the new value to all connected clients).
+
+Since it's hard to know exactly when rankings have been affected or not, we're cheating by using a fixed value (`x`) instead. We only commit results to the database if the difference between the current score and the freshly calculated score is greater than `x`. 
+
+To get this value `x`, we calculate the "power" of a single vote after `n` days. We will assume that after n days, a single vote will not be powerful enough to affect posts' ranking order.
+
+The value of `n` depends on how much votes your posts are getting: the more votes you get, the lower `n` can be. 
