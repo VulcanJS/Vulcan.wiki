@@ -1,5 +1,9 @@
 Here are the planned features for Telescope, in no particular order.
 
+### Email notifications
+
+Email messages for new notifications. Would also be nice to have a digest option that gives you an overview of the day's activity. 
+
 ### Search
 
 Full-text search for both posts and comments
