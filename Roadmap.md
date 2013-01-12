@@ -1,5 +1,9 @@
 Here are the planned features for Telescope, in no particular order.
 
+### Invites
+
+Let each user invite a limited number of people.
+
 ### Email notifications
 
 Email messages for new notifications. Would also be nice to have a digest option that gives you an overview of the day's activity. 
