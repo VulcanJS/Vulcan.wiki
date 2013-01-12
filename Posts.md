@@ -1,8 +1,10 @@
 Posts are pretty simple objects. Here is a quick overview of their structure.
 
-Note that since Telescope uses MongoDB, a lot of data is denormalized, which simply means it can appear in multiple place. 
+Since Telescope uses MongoDB, a lot of data is denormalized, which simply means it can appear in multiple place. 
 
 A good example would be the number of comments: we could get it from a simple "count" database query on the comments collection, but we also store it on each post object to avoid having to redo that operation every time we display a post. 
+
+Also due to MongoDB being NoSQL, do not expect every single post to have the exact same data structure. Some properties can end up being left blank or not existing for some posts. 
 
 ## A Sample Post
 
@@ -14,6 +16,7 @@ body: ""
 categories: Array[0]
 comments: 77
 headline: "Introducing Telescope"
+inactive: false
 postId: "0e0b26c9-c06c-4e02-8a71-29351714825d"
 score: 0.013237893608981862
 status: 2
@@ -53,6 +56,10 @@ The number of comments this post has received.
 
 Timestamp of the post creation.
 
+### downvoters (array)
+
+An array of the user ids of people who have downvoted the post. 
+
 ### headline (string)
 
 Post headline.
@@ -78,3 +85,19 @@ Posts can be Pending (status = 1), Approved (status = 2), or Rejected (status = 
 Sticky posts are always shown at the top of the list.
 
 ### submitted (int)
+
+The submitted timestamp indicates the time a post first *appeared* on the site, i.e. the time a pending post was first marked as approved. Telescope almost always uses this timestamp rather than `createdAt`.
+
+Note that when post approval is not necessary, this is set at the same time as `createdAt`. 
+
+### upvoters (array)
+
+An array of the user ids of people who have upvoted the post. 
+
+### userId (string)
+
+The id of the post author.
+
+### votes (int)
+
+The number of votes the post has received. 
