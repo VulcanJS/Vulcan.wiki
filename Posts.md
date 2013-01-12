@@ -70,8 +70,6 @@ A flag that is set when posts are older than a certain length of time. Inactive 
 
 Upvoting/downvoting a post automatically sets the flag to false until the next scoring cycle.
 
-### postId
-
 ### score (float)
 
 The final score used to rank posts. Depends both on the `baseScore` and the time from submission, and is recalculated an regular intervals.
