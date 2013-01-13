@@ -17,7 +17,6 @@ categories: Array[0]
 comments: 77
 headline: "Introducing Telescope"
 inactive: false
-postId: "0e0b26c9-c06c-4e02-8a71-29351714825d"
 score: 0.013237893608981862
 status: 2
 sticky: true
@@ -27,6 +26,8 @@ url: "http://sachagreif.com/introducing-telescope/"
 userId: "e68e20f6-f313-467f-8bad-5ef9737d631e"
 votes: 115
 ```
+
+## Posts Properties
 
 ### _id (string)
 
