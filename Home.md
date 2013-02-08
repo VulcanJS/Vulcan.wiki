@@ -5,3 +5,4 @@ Welcome to the Telescope wiki!
 * [Settings](https://github.com/SachaG/Telescope/wiki/Settings)
 * [Scoring](https://github.com/SachaG/Telescope/wiki/Scoring)
 * [Posts](https://github.com/SachaG/Telescope/wiki/Posts)
+* [Windows Setup](https://github.com/SachaG/Telescope/wiki/Windows-Setup)
