@@ -40,6 +40,21 @@ If you want to, you can use an image as your logo. If provided, that image will 
 
 If you provide an image, you will need to specify the dimensions you want it to be displayed at. 
 
+### Default Email
+
+The email address used as a "from" address for sending out site notifications.
+
+### New Posts Notifications
+
+Whether admins should be notified of new posts by email or not. 
+
+### Colors
+
+- Background Color: site background.
+- Secondary Color: for secondary elements, usually those that are inactive. 
+- Button Color: main site color for buttons, links, errors, etc. 
+- Header Color: header background color. 
+
 ### Mixpanel, Clicky, and Gosquared IDs
 
 API keys for hooking up various analytics services. Each analytic service's snippet code will only be loaded if their respective ID is provided.
