@@ -27,7 +27,3 @@ Add user profiles with submission and comment history (and in a second phase, up
 ### Better Settings
 
 Improve Settings screen with a better layout and the ability to customize Telescope colors.
-
-### RSS Feeds
-
-Add RSS feeds for `/digest` and `/new`
