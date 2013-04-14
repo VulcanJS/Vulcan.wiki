@@ -4,7 +4,7 @@ This means you will need to compile SCSS files yourself, either via the Ruby gem
 
 Of course, you can also simply edit the already outputted CSS, although I don't recommend it for big customizations. 
 
-You will need to include [Susy](http://susy.oddbird.net) for the grid mixins. here's a `config.rb` Compass config file you can use:
+You will need to include [Susy](http://susy.oddbird.net) for the grid mixins. here's a `config.rb` Compass config file you can use (put it in `client/`):
 
 ```ruby
 # Require any additional compass plugins here.
