@@ -8,9 +8,9 @@ If this is checked, new user accounts will need to be approved before they can a
 
 If this is checked, anybody will be able to view the site's content, but users will need to be approved before they can post. 
 
-### Posts must be approved by admin?
+### Default Email
 
-If this is checked, posts will be marked as "pending" by default and will need to be individually be approved before they're displayed on the site. 
+The email address used as a "from" address for sending out site notifications.
 
 ### Scoring Frequency
 
@@ -32,6 +32,10 @@ The maximum number of posts users can post per 24 hour period (also an anti-floo
 
 Your site's title as it appears in the nav bar. 
 
+### Tagline
+
+Your site's tagline.
+
 ### Logo URL
 
 If you want to, you can use an image as your logo. If provided, that image will replace the site title text.
@@ -40,16 +44,9 @@ If you want to, you can use an image as your logo. If provided, that image will 
 
 If you provide an image, you will need to specify the dimensions you want it to be displayed at. 
 
-### Default Email
-
-The email address used as a "from" address for sending out site notifications.
-
-### New Posts Notifications
-
-Whether admins should be notified of new posts by email or not. 
-
 ### Colors
 
+Change the default colors using hex codes, e.g. #f0f0f0.
 - Background Color: site background.
 - Secondary Color: for secondary elements, usually those that are inactive. 
 - Button Color: main site color for buttons, links, errors, etc. 
