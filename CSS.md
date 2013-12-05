@@ -6,6 +6,8 @@ Of course, you can also simply edit the already outputted CSS, although I don't 
 
 You will need to include [Susy](http://susy.oddbird.net) for the grid mixins. here's a `config.rb` Compass config file you can use (put it in `client/`):
 
+You will also neet to download the gem compass-susy-plugin by doing : gem install compass-susy-plugin
+
 ```ruby
 # Require any additional compass plugins here.
 require "susy"
