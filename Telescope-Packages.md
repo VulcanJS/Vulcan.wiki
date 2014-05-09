@@ -8,6 +8,7 @@ Candidates for packaging could include:
 - RSS Feeds
 - API
 - Mailchimp integration
+- Notifications
 
 Even if these packages are included by default, removing them should not break the app. 
 
