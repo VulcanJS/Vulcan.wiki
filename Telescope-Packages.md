@@ -9,6 +9,8 @@ Candidates for packaging could include:
 - API
 - Mailchimp integration
 - Notifications
+- Invites
+- 
 
 Even if these packages are included by default, removing them should not break the app. 
 
