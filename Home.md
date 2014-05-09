@@ -7,3 +7,4 @@ Welcome to the Telescope wiki!
 * [Posts](https://github.com/SachaG/Telescope/wiki/Posts)
 * [Windows Setup](https://github.com/SachaG/Telescope/wiki/Windows-Setup)
 * [CSS](https://github.com/SachaG/Telescope/wiki/CSS)
+* [Packages](https://github.com/TelescopeJS/Telescope/wiki/Telescope-Packages)
