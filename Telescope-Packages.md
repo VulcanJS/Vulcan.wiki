@@ -5,6 +5,8 @@ Candidates for packaging could include:
 - Tags
 - Search
 - Digest
+- RSS Feeds
+- API
 
 Even if these packages are included by default, removing them should not break the app. 
 
