@@ -1,4 +1,4 @@
-In order to make Telescope's codebase lighter and cleaner, non-core features should be made into packages whenever possible. 
+In order to make Telescope's codebase lighter and cleaner (and help with testing), non-core features should be made into packages whenever possible.
 
 Candidates for packaging could include: 
 
