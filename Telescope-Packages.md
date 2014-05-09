@@ -7,6 +7,7 @@ Candidates for packaging could include:
 - Digest
 - RSS Feeds
 - API
+- Mailchimp integration
 
 Even if these packages are included by default, removing them should not break the app. 
 
