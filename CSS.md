@@ -4,9 +4,8 @@ This means you will need to compile SCSS files yourself, either via the Ruby gem
 
 Of course, you can also simply edit the already outputted CSS, although I don't recommend it for big customizations. 
 
-You will need to include [Susy](http://susy.oddbird.net) for the grid mixins. here's a `config.rb` Compass config file you can use (put it in `client/`):
+You will need to include [Susy](http://susy.oddbird.net) for the grid mixins. Here's a `config.rb` Compass config file you can use (put it in `client/`):
 
-You will also neet to download the gem compass-susy-plugin by doing : gem install compass-susy-plugin
 
 ```ruby
 # Require any additional compass plugins here.
@@ -14,7 +13,7 @@ require "susy"
 
 # Set this to the root of your project when deployed:
 http_path = "/"
-css_dir = "css"
+css_dir = "stylesheets"
 sass_dir = "sass"
 images_dir = "img"
 javascripts_dir = "js"
@@ -35,4 +34,15 @@ color_output = false
 # preferred_syntax = :sass
 # and then run:
 # sass-convert -R --from scss --to sass sass scss && rm -rf sass && mv scss sass
+```
+You will also neet to download the gem `compass-susy-plugin` by doing:
+
+```bash
+$ gem install compass-susy-plugin
+```
+
+Then, you can have compass watch and compile the changes with:
+
+```bash
+$ compass watch client
 ```
