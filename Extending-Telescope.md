@@ -1,5 +1,11 @@
 There are a few patterns and objects available to easily extend Telescope through packages.
 
+Note that whenever using one of these arrays, it might be prudent to first make sure of its existence with:
+
+```
+myArray = typeof myArray === 'undefined' ? [] : myArray;
+```
+
 ### addToPostSchema
 
 You can add properties to the `Posts` collection's schema by adding them to the `addToPostSchema` array:
