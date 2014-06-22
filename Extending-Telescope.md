@@ -49,3 +49,11 @@ viewNav = viewNav.concat([
   }
 ]);
 ```
+
+### preloadSubscriptions
+
+You can add subscriptions to be preloaded by the router by adding them to the `preloadSubscriptions` array:
+
+```
+preloadSubscriptions.push({subName: 'posts', subArguments: {limit: 10}});
+```
