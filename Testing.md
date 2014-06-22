@@ -7,6 +7,8 @@ Things to test:
 * Deleting a post
 * Upvoting a post
 * Downvoting a post
+* Adding a tag to a post
+* Removing a tag from a post
 
 ### Comments
 
