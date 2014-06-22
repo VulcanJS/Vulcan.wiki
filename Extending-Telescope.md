@@ -26,3 +26,20 @@ adminNav.push({
   label: 'Categories'
 });
 ```
+
+### viewNav
+
+You can add items to the views menu by adding them to the `viewNav` array:
+
+```
+viewNav = viewNav.concat([
+  {
+    route: 'posts_top',
+    label: 'Top'
+  },
+  {
+    route: 'posts_new',
+    label: 'New'
+  }
+]);
+```
