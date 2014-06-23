@@ -84,7 +84,8 @@ viewParameters.push({
         }
       });
     }else{
-      // if query is empty, just return parameters that will result in an empty collection
+      // if query is empty, just return parameters that 
+      // will result in an empty collection
       var parameters = {find:{_id: 0}};
     }
     return parameters;
