@@ -2,7 +2,7 @@ There are a few patterns and objects available to easily extend Telescope throug
 
 Note that whenever using one of these arrays, it might be prudent to first make sure of its existence with:
 
-```
+```js
 myArray = typeof myArray === 'undefined' ? [] : myArray;
 ```
 
@@ -10,7 +10,7 @@ myArray = typeof myArray === 'undefined' ? [] : myArray;
 
 You can add properties to the `Posts` collection's schema by adding them to the `addToPostSchema` array:
 
-```
+```js
 addToPostSchema.push(
   {
     propertyName: 'categories',
@@ -26,7 +26,7 @@ addToPostSchema.push(
 
 You can add items to the admin menu by adding them to the `adminNav` array:
 
-```
+```js
 adminNav.push({
   route: 'categories',
   label: 'Categories'
@@ -37,7 +37,7 @@ adminNav.push({
 
 You can add items to the views menu by adding them to the `viewNav` array:
 
-```
+```js
 viewNav = viewNav.concat([
   {
     route: 'posts_top',
@@ -54,7 +54,7 @@ viewNav = viewNav.concat([
 
 You can add subscriptions to be preloaded by the router by adding them to the `preloadSubscriptions` array:
 
-```
+```js
 preloadSubscriptions.push({subName: 'posts', subArguments: {limit: 10}});
 ```
 
@@ -62,7 +62,7 @@ preloadSubscriptions.push({subName: 'posts', subArguments: {limit: 10}});
 
 You can add items to the top search bar by adding template names to the `navItems` array:
 
-```
+```js
 navItems.push('searchNav');
 ```
 
@@ -70,7 +70,7 @@ navItems.push('searchNav');
 
 You can add post list views (like `new`, `pending`, `search`, etc.) by adding objects to the `viewParameters` array:
 
-```
+```js
 viewParameters.push({
   search: function (terms, baseParameters) {
     // if query is empty, just return parameters 
