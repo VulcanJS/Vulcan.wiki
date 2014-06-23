@@ -57,3 +57,11 @@ You can add subscriptions to be preloaded by the router by adding them to the `p
 ```
 preloadSubscriptions.push({subName: 'posts', subArguments: {limit: 10}});
 ```
+
+### navItems
+
+You can add items to the top search bar by adding template names to the `navItems` array:
+
+```
+navItems.push('searchNav');
+```
