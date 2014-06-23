@@ -68,7 +68,21 @@ navItems.push('searchNav');
 
 ### viewParameters
 
-You can add post list views (like `new`, `pending`, `search`, etc.) by adding objects to the `viewParameters` array:
+You can add post list views (like `new`, `pending`, `search`, etc.) by adding objects to the `viewParameters` array.
+
+The parameter function should take a query terms (`terms`) object and a base parameters (`baseParameters`) object (if you want to extend common parameters), and return a `parameters` object which will be used to find the desired posts. 
+
+This function will then be called in `lib/parameters.js`.
+
+Note that you don't need to use `terms` and `baseParameters` in your function. Here's a simple example for the `best` view:
+
+```js
+viewParameters.best = function (terms, baseParameters) {
+  return deepExtend(true, baseParameters, {options: {sort: {sticky: -1, baseScore: -1}}});
+}
+```
+
+And here's a more complex example for the `search` view:
 
 ```js
 viewParameters.push({
@@ -91,7 +105,3 @@ viewParameters.push({
   }
 });
 ```
-
-The parameter function should take query terms (`terms`) and an optional base parameters (`baseParameters`) object (if you want to extend common parameters), and return a `parameters` object which will be used to find the desired posts. 
-
-This function will then be called in `lib/parameters.js`.
