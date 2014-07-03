@@ -3,7 +3,7 @@ Things to test:
 ### Posts
 
 * Submitting a new post
-    * With default settings
+  * With default settings
     * Pending
     * With custom date/time
 * Editing a post
