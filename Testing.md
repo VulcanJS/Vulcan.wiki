@@ -4,8 +4,8 @@ Things to test:
 
 * Submitting a new post
   * With default settings
-    * Pending
-    * With custom date/time
+  * Pending
+  * With custom date/time
 * Editing a post
 * Deleting a post
 * Upvoting a post
