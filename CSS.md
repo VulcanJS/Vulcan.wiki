@@ -1,7 +1,7 @@
 ## Intro
 Telescope's CSS uses SASS with the SCSS syntax. 
 
-The SCSS is automatically compiled using the [meteor-scss](https://github.com/fourseven/meteor-scss/) package, which is backed by [node-sass](https://github.com/sass/node-sass), which is a node interface into [libsass](https://github.com/sass/libsass). What does all that mean for you? You can just write SCSS and it will just work, but it does come with some limitations. Here's the important excerpt from the node-sass [README](https://github.com/sass/node-sass/blob/master/README.md):
+The SCSS is automatically compiled using the [fourseven:scss](https://github.com/fourseven/meteor-scss/) package, which is backed by [node-sass](https://github.com/sass/node-sass), which is a node interface into [libsass](https://github.com/sass/libsass). What does all that mean for you? You can just write SCSS and it will just work, but it does come with some limitations. Here's the important excerpt from the node-sass [README](https://github.com/sass/node-sass/blob/master/README.md):
 
 > The libsass library is not currently at feature parity with the 3.2 Ruby Gem that most Sass users will use, and has little-to-no support for 3.3 syntax. While we try our best to maintain feature parity with libsass, we can not enable features that have not been implemented in libsass yet.
 
