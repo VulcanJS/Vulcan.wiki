@@ -1,4 +1,10 @@
 ## Automated Testing
+**Note**: The test runner is currently disabled in master while we figure out how roll this out to all developers. To enabled the test runner (strongly encouraged!) remove the `#` from the following lines in `.meteor/packages`
+```
+# sanjo:jasmine
+# velocity:html-reporter
+```
+
 Disclaimer: Automated testing is pretty new for Telescope and is still in development for Meteor in general so some of this may change, but it should be relatively stable.
 
 Telescope uses the standard [velocity framework](http://velocity.meteor.com/) and the [meteor-jasmine](https://github.com/Sanjo/meteor-jasmine) package for automated testing. It was chosen because it's the most stable and covers the most [testing modes](http://www.meteortesting.com/blog/e72fe/the-7-testing-modes-of-meteor).
